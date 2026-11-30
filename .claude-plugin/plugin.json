@@ -1,6 +1,6 @@
 {
   "name": "wordpress-cloudflare-wordfence",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Connect a WordPress site to Cloudflare Free and harden it with Wordfence, the same way every time.",
   "author": {
     "name": "Marsad Labs",
